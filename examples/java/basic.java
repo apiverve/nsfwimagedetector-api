@@ -14,7 +14,7 @@ public class BasicExample {
         try {
             // Request body
             Map&lt;String, Object&gt; parameters &#x3D; new HashMap&lt;&gt;();
-        parameters.put(&quot;image&quot;, &quot;https://upload.wikimedia.org/wikipedia/commons/a/a7/Camponotus_flavomarginatus_ant.jpg&quot;);
+        parameters.put(&quot;image&quot;, &quot;http://images.cocodataset.org/val2017/000000039769.jpg&quot;);
 
             // Execute the API request
             APIResponse response = client.execute(parameters);

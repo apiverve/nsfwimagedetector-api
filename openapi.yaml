@@ -84,4 +84,4 @@ components:
 security:
   - api_key: []
 sampleRequest:
-  image: https://upload.wikimedia.org/wikipedia/commons/a/a7/Camponotus_flavomarginatus_ant.jpg
+  image: http://images.cocodataset.org/val2017/000000039769.jpg

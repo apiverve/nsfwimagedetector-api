@@ -31,7 +31,7 @@ The NSFW Image Detector API provides a simple, reliable way to integrate nsfw im
 async function callNSFWImageDetectorAPI() {
     try {
         const requestBody = {
-    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Camponotus_flavomarginatus_ant.jpg"
+    "image": "http://images.cocodataset.org/val2017/000000039769.jpg"
 };
 
         const response = await fetch('https://api.apiverve.com/v1/nsfwimagedetector', {

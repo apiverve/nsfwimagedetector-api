@@ -15,7 +15,7 @@ async function callNSFWImageDetectorAPI() {
   try {
     // Request body
     const requestBody &#x3D; {
-    &quot;image&quot;: &quot;https://upload.wikimedia.org/wikipedia/commons/a/a7/Camponotus_flavomarginatus_ant.jpg&quot;
+    &quot;image&quot;: &quot;http://images.cocodataset.org/val2017/000000039769.jpg&quot;
 };
 
     const response = await fetch(API_URL, {
