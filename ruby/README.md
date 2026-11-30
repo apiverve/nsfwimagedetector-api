@@ -35,7 +35,7 @@ require 'apiverve_nsfwimagedetector'
 client = APIVerve::Nsfwimagedetector::Client.new(api_key: "YOUR_API_KEY")
 
 # Make a request
-response = client.execute({ image: "https://upload.wikimedia.org/wikipedia/commons/a/a7/Camponotus_flavomarginatus_ant.jpg" })
+response = client.execute({ image: "http://images.cocodataset.org/val2017/000000039769.jpg" })
 
 # Print the response
 puts response
@@ -55,7 +55,7 @@ response = client.execute_with_url("https://example.com/image.jpg")
 
 ```ruby
 begin
-  response = client.execute({ image: "https://upload.wikimedia.org/wikipedia/commons/a/a7/Camponotus_flavomarginatus_ant.jpg" })
+  response = client.execute({ image: "http://images.cocodataset.org/val2017/000000039769.jpg" })
   puts response["data"]
 rescue APIVerve::Nsfwimagedetector::ValidationError => e
   puts "Validation error: #{e.errors.join(', ')}"

@@ -10,7 +10,7 @@ module APIVerve
     #
     # @example Basic usage
     #   client = APIVerve::Nsfwimagedetector::Client.new(api_key: "your_api_key")
-    #   response = client.execute({ image: "https://upload.wikimedia.org/wikipedia/commons/a/a7/Camponotus_flavomarginatus_ant.jpg" })
+    #   response = client.execute({ image: "http://images.cocodataset.org/val2017/000000039769.jpg" })
     #   puts response
     #
     # @see https://apiverve.com/marketplace/nsfwimagedetector?utm_source=ruby&utm_medium=referral&utm_content=readme
