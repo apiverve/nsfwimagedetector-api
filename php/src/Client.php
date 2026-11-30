@@ -15,7 +15,7 @@ use APIVerve\Nsfwimagedetector\Exceptions\ValidationException;
  * @example Basic usage
  * ```php
  * $client = new Client('your_api_key');
- * $response = $client->execute(['image' => 'https://upload.wikimedia.org/wikipedia/commons/a/a7/Camponotus_flavomarginatus_ant.jpg']);
+ * $response = $client->execute(['image' => 'http://images.cocodataset.org/val2017/000000039769.jpg']);
  * print_r($response);
  * ```
  *
