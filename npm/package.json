@@ -1,6 +1,6 @@
 {
   "name": "@apiverve/nsfwimagedetector",
-  "version": "1.2.7",
+  "version": "1.2.8",
   "description": "NSFW Image Detector is an NSFW detection API that checks whether an image contains explicit adult content. Upload a JPG, PNG or GIF up to 5 MB, or pass an image URL, to get isNSFW and isSafe flags.",
   "main": "index.js",
   "types": "index.d.ts",
